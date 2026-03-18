@@ -1,0 +1,25 @@
+# Environment variables — NEVER commit your API keys
+.env
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Saved conversations (local data, no need to push)
+conversations/
+
+# ChromaDB local data
+chroma_db/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
